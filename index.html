@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impresa Idealì Gloria - Azienda di Costruzioni</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#1e7c3c;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#0d4620;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Building blocks -->
+                    <rect x="20" y="60" width="20" height="30" fill="url(#logoGradient)"/>
+                    <rect x="45" y="40" width="20" height="50" fill="url(#logoGradient)"/>
+                    <rect x="70" y="50" width="20" height="40" fill="url(#logoGradient)"/>
+                    <!-- Windows -->
+                    <rect x="24" y="65" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                    <rect x="24" y="77" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                    <rect x="49" y="50" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                    <rect x="49" y="62" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                    <rect x="49" y="74" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                    <rect x="74" y="60" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                    <rect x="74" y="72" width="5" height="5" fill="#ffffff" opacity="0.7"/>
+                </svg>
+                <span class="company-name">Impresa Idealì Gloria</span>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Chi Siamo</a></li>
+                <li><a href="#services">Servizi</a></li>
+                <li><a href="#projects">Progetti</a></li>
+                <li><a href="#contact">Contatti</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in-down">Lavori di Costruzione Lussuosi</h1>
+            <p class="fade-in-up">Costruiamo i tuoi sogni con qualità superiore e competenza tecnica eccellente</p>
+            <a href="#projects" class="cta-button fade-in-up">Scopri i nostri progetti</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about slide-in-section">
+        <div class="container">
+            <h2 class="section-title">Chi Siamo</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23e8f5e9' width='400' height='300'/%3E%3Crect x='50' y='80' width='150' height='160' fill='%231e7c3c'/%3E%3Crect x='200' y='60' width='150' height='180' fill='%232d9d4d'/%3E%3Cpolygon points='100,60 50,120 150,120' fill='%23d4af37'/%3E%3Cpolygon points='275,40 200,120 350,120' fill='%23f4c430'/%3E%3C/svg%3E" alt="Chi siamo">
+                </div>
+                <div class="about-text">
+                    <h3>Decenni di Esperienza e Successo</h3>
+                    <p>Impresa Idealì Gloria si specializza in lavori di costruzione moderni e lussuosi. Disponiamo di un team di ingegneri e operai specializzati con oltre 20 anni di esperienza nel settore.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Progetti Contemporanei</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Qualità Superiore</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Rispetto delle Scadenze</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Prezzi Competitivi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services slide-in-section">
+        <div class="container">
+            <h2 class="section-title">I nostri Servizi</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Costruzione Residenziale</h3>
+                    <p>Offriamo soluzioni costruttive residenziali moderne e lussuose adatte alle esigenze della tua famiglia</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Progetti Commerciali</h3>
+                    <p>Esecuzione di progetti commerciali professionali ai massimi standard di qualità</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Ristrutturazione e Rinovamento</h3>
+                    <p>Servizi completi di ristrutturazione e rinovamento per ogni tipo di edificio</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h3>Consulenza Tecnica</h3>
+                    <p>Consulenze tecniche specializzate dai nostri esperti qualificati</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Interior Design</h3>
+                    <p>Progetti d'interior design contemporanei e lussuosi secondo le tue preferenze</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Paesaggistica</h3>
+                    <p>Progettazione e allestimento di giardini e spazi verdi con alta professionalità</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects slide-in-section">
+        <div class="container">
+            <h2 class="section-title">I Nostri Ultimi Progetti</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%235d8a3a' width='400' height='300'/%3E%3Crect x='60' y='80' width='120' height='160' fill='%23c4956d'/%3E%3Crect x='80' y='100' width='25' height='25' fill='%23aed5ff'/%3E%3Crect x='130' y='100' width='25' height='25' fill='%23aed5ff'/%3E%3Crect x='80' y='150' width='25' height='25' fill='%23aed5ff'/%3E%3Crect x='130' y='150' width='25' height='25' fill='%23aed5ff'/%3E%3Cpolygon points='120,60 50,90 190,90' fill='%23d4423f'/%3E%3C/svg%3E" alt="Progetto 1">
+                    </div>
+                    <div class="project-overlay">
+                        <h3>Villa Residenziale Lussuosa</h3>
+                        <p>Costruzione di villa moderna con superficie di 400 metri quadri</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%2336424a' width='400' height='300'/%3E%3Cg fill='%23888888'%3E%3Crect x='40' y='50' width='30' height='40'/%3E%3Crect x='90' y='40' width='30' height='50'/%3E%3Crect x='140' y='55' width='30' height='35'/%3E%3Crect x='190' y='45' width='30' height='45'/%3E%3Crect x='240' y='50' width='30' height='40'/%3E%3Crect x='290' y='55' width='30' height='35'/%3E%3C/g%3E%3Crect y='110' width='400' height='190' fill='%23d0d0d0'/%3E%3C/svg%3E" alt="Progetto 2">
+                    </div>
+                    <div class="project-overlay">
+                        <h3>Edificio Commerciale Multipiano</h3>
+                        <p>Costruzione di edificio commerciale moderno con 10 piani</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23e8d4b8' width='400' height='300'/%3E%3Crect x='80' y='120' width='240' height='120' fill='%23b8956b'/%3E%3Crect x='100' y='140' width='50' height='40' fill='%237f6f47'/%3E%3Crect x='175' y='140' width='50' height='40' fill='%237f6f47'/%3E%3Crect x='250' y='140' width='50' height='40' fill='%237f6f47'/%3E%3Crect x='80' y='100' width='240' height='20' fill='%2390763a'/%3E%3C/svg%3E" alt="Progetto 3">
+                    </div>
+                    <div class="project-overlay">
+                        <h3>Centro Commerciale Moderno</h3>
+                        <p>Costruzione di centro commerciale con design contemporaneo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats slide-in-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="200">0</h3>
+                    <p>Progetti Completati</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="500">0</h3>
+                    <p>Clienti Soddisfatti</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="20">0</h3>
+                    <p>Anni di Esperienza</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="98">0</h3>
+                    <p>Tasso di Soddisfazione %</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact slide-in-section">
+        <div class="container">
+            <h2 class="section-title">Contatti</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefono</h4>
+                            <p>+39 123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@impresaglioria.it</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Indirizzo</h4>
+                            <p>Via Roma 123, Milano, Italia</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Il tuo nome" required>
+                    <input type="email" placeholder="La tua email" required>
+                    <input type="text" placeholder="Oggetto del messaggio" required>
+                    <textarea placeholder="Il tuo messaggio" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Invia Messaggio</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Impresa Idealì Gloria</h4>
+                    <p>Azienda specializzata in lavori di costruzione e edilizia di qualità superiore</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Link Veloci</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Chi Siamo</a></li>
+                        <li><a href="#services">Servizi</a></li>
+                        <li><a href="#projects">Progetti</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Seguici</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Impresa Idealì Gloria. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

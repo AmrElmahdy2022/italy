@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informazioni Tecniche - Impresa Idealì Gloria</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #1e7c3c 0%, #2d9d4d 100%);
+            color: #333;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #1e7c3c;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        h2 {
+            color: #2d9d4d;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 10px;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        .info-box {
+            background: #f5f5f5;
+            padding: 15px;
+            border-right: 4px solid #1e7c3c;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        ul {
+            margin-left: 30px;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        code {
+            background: #e8f5e9;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #0d3b20;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .feature {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-top: 3px solid #1e7c3c;
+        }
+        
+        .feature strong {
+            color: #1e7c3c;
+        }
+        
+        a {
+            color: #1e7c3c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background: #1e7c3c;
+            color: white;
+        }
+        
+        tr:hover {
+            background: #f9f9f9;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            padding: 10px 20px;
+            background: #1e7c3c;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .back-link:hover {
+            background: #2d9d4d;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Torna al Sito</a>
+        
+        <h1>🔧 Informazioni Tecniche e Dettagli</h1>
+        
+        <section>
+            <h2>📂 Struttura dei File</h2>
+            <div class="info-box">
+                <pre>
+italy/
+├── index.html              (Pagina Principale)
+├── styles.css              (Stili CSS)
+├── script.js               (File JavaScript)
+├── README.md               (Documentazione Principale)
+├── README_IT.md            (Documentazione Italiana)
+├── CUSTOMIZATION.md        (Guida Personalizzazione)
+├── CUSTOMIZATION_IT.md     (Guida Personalizzazione Italiana)
+└── technical.html          (Questo File)
+                </pre>
+            </div>
+        </section>
+        
+        <section>
+            <h2>🎨 Sistema di Colori</h2>
+            <table>
+                <tr>
+                    <th>Nome</th>
+                    <th>Codice</th>
+                    <th>Anteprima</th>
+                    <th>Uso</th>
+                </tr>
+                <tr>
+                    <td>Verde Primario</td>
+                    <td>#1e7c3c</td>
+                    <td style="background: #1e7c3c; color: white;">■</td>
+                    <td>Titoli e Pulsanti</td>
+                </tr>
+                <tr>
+                    <td>Verde Secondario</td>
+                    <td>#2d9d4d</td>
+                    <td style="background: #2d9d4d; color: white;">■</td>
+                    <td>Gradienti e Sfondi</td>
+                </tr>
+                <tr>
+                    <td>Oro</td>
+                    <td>#d4af37</td>
+                    <td style="background: #d4af37; color: black;">■</td>
+                    <td>Dettagli e Accenti</td>
+                </tr>
+                <tr>
+                    <td>Grigio Chiaro</td>
+                    <td>#f5f5f5</td>
+                    <td style="background: #f5f5f5; color: black; border: 1px solid #ddd;">■</td>
+                    <td>Sfondi Sezioni</td>
+                </tr>
+            </table>
+        </section>
+        
+        <section>
+            <h2>⚡ Effetti e Animazioni</h2>
+            <div class="feature-list">
+                <div class="feature">
+                    <strong>Fade In/Out</strong>
+                    <p>Scomparsa e comparsa fluida</p>
+                </div>
+                <div class="feature">
+                    <strong>Slide In</strong>
+                    <p>Scorrimento dai lati</p>
+                </div>
+                <div class="feature">
+                    <strong>Scale Transform</strong>
+                    <p>Ingrandimento e rimpicciolimento fluido</p>
+                </div>
+                <div class="feature">
+                    <strong>Hover Effects</strong>
+                    <p>Effetti al passaggio</p>
+                </div>
+                <div class="feature">
+                    <strong>Scroll Animation</strong>
+                    <p>Animazioni durante lo scorrimento</p>
+                </div>
+                <div class="feature">
+                    <strong>Parallax Effect</strong>
+                    <p>Effetto prospettiva</p>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>🔐 Miglioramenti Inclusi</h2>
+            <ul>
+                <li><strong>SEO:</strong> Titoli HTML corretti e struttura semantica</li>
+                <li><strong>Accessibilità:</strong> Supporto completo per lingue diverse</li>
+                <li><strong>Prestazioni:</strong> Ottimizzazione velocità e prestazioni</li>
+                <li><strong>Mobile First:</strong> Design orientato al mobile</li>
+                <li><strong>Responsive:</strong> Funziona su tutti i formati di schermo</li>
+                <li><strong>Cross-browser:</strong> Compatibile con browser moderni</li>
+                <li><strong>Animazioni:</strong> Effetti fluidi e belli</li>
+                <li><strong>Lazy Loading:</strong> Caricamento efficiente immagini</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>📱 Formati Schermo Supportati</h2>
+            <table>
+                <tr>
+                    <th>Dispositivo</th>
+                    <th>Larghezza</th>
+                    <th>Vantaggi</th>
+                </tr>
+                <tr>
+                    <td>Smartphone</td>
+                    <td>320px - 480px</td>
+                    <td>Menu a discesa, verticale</td>
+                </tr>
+                <tr>
+                    <td>Tablet</td>
+                    <td>481px - 768px</td>
+                    <td>Griglia flessibile migliorata</td>
+                </tr>
+                <tr>
+                    <td>Computer</td>
+                    <td>769px - 1200px</td>
+                    <td>Visualizzazione tutte funzioni</td>
+                </tr>
+                <tr>
+                    <td>Schermi Grandi</td>
+                    <td>1200px+</td>
+                    <td>Layout perfetto</td>
+                </tr>
+            </table>
+        </section>
+        
+        <section>
+            <h2>🔗 Sezioni Principali</h2>
+            <ul>
+                <li><strong>Navigation:</strong> Menu fisso con logo e cambio menu per dispositivi</li>
+                <li><strong>Hero Section:</strong> Sezione hero con sfondo sfumato e pulsanti CTA</li>
+                <li><strong>About:</strong> Informazioni azienda con immagini e funzionalità</li>
+                <li><strong>Services:</strong> 6 servizi con design scheda moderno</li>
+                <li><strong>Projects:</strong> Galleria progetti con effetti interattivi</li>
+                <li><strong>Stats:</strong> Statistiche importanti con contatore dinamico</li>
+                <li><strong>Contact:</strong> Modulo di contatto e dati azienda</li>
+                <li><strong>Footer:</strong> Link veloci e social media</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>🎯 Funzionalità Interattive</h2>
+            <div class="info-box">
+                <ul>
+                    <li>Cambio fluido menu su smartphone</li>
+                    <li>Rilevamento posizione attuale nella navigazione</li>
+                    <li>Contatore dinamico per numeri all'apparizione</li>
+                    <li>Gestione modulo contatto con messaggio successo</li>
+                    <li>Barra di avanzamento scorrimento in alto</li>
+                    <li>Effetti apparizione elementi allo scorrimento</li>
+                    <li>Scorciatoie tastiera (Escape per chiudere menu)</li>
+                    <li>Effetti hover migliorati su tutti elementi</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section>
+            <h2>⚙️ Requisiti Tecnici</h2>
+            <ul>
+                <li>Browser moderno che supporta HTML5 e CSS3</li>
+                <li>JavaScript abilitato (per effetti interattivi)</li>
+                <li>Connessione internet (per caricare Font Awesome)</li>
+                <li>Risoluzione schermo minima 320px (mobile)</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>🚀 Prossimi Passi</h2>
+            <ul>
+                <li>Sostituire immagini SVG con immagini reali</li>
+                <li>Aggiornare dati e contatti azienda</li>
+                <li>Collegare modulo contatto a server di elaborazione</li>
+                <li>Aggiungere più immagini progetti</li>
+                <li>Migliorare SEO per motori ricerca</li>
+                <li>Pubblicare sito su server hosting</li>
+                <li>Configurare certificato SSL (HTTPS)</li>
+                <li>Aggiungere Google Analytics</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>📚 Risorse Aggiuntive</h2>
+            <ul>
+                <li><a href="https://fontawesome.com/icons" target="_blank">Icone Font Awesome</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">Documentazione CSS MDN</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">Documentazione JavaScript MDN</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML</a></li>
+                <li><a href="https://www.w3schools.com/css/" target="_blank">W3Schools CSS</a></li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>💡 Consigli Prestazioni</h2>
+            <div class="info-box">
+                <ul>
+                    <li><strong>Compressione Immagini:</strong> Usa TinyPNG o ImageOptim</li>
+                    <li><strong>Minificazione:</strong> Riduci CSS e JavaScript</li>
+                    <li><strong>CDN:</strong> Usa CDN per file pesanti</li>
+                    <li><strong>Caching:</strong> Abilita browser cache</li>
+                    <li><strong>Lazy Loading:</strong> Carica immagini in modo pigro</li>
+                    <li><strong>PageSpeed:</strong> Usa Google PageSpeed Insights</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section>
+            <h2>📞 Supporto e Aiuto</h2>
+            <div class="info-box">
+                <p>Per aiuto nella personalizzazione del sito, consulta questi file:</p>
+                <ul>
+                    <li><code>README_IT.md</code> - Documentazione principale italiana</li>
+                    <li><code>CUSTOMIZATION_IT.md</code> - Guida personalizzazione completa</li>
+                    <li><code>technical.html</code> - Questo file (info tecniche)</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section style="text-align: center; margin-top: 50px; padding-top: 30px; border-top: 2px solid #d4af37;">
+            <h3 style="color: #1e7c3c;">Creato con ❤️</h3>
+            <p style="color: #666; margin-top: 10px;">Per Impresa Idealì Gloria - Azienda di Costruzioni Italiana</p>
+            <p style="color: #999; margin-top: 20px;">© 2024 Tutti i diritti riservati</p>
+        </section>
+    </div>
+</body>
+</html>
